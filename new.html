@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Netflix Nigeria - Clone</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="nw.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <!-- HEADER -->
+    <header class="header">
+      <div class="logo">NETFLIX</div>
+      <button class="btn-signin">Sign In</button>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+      <div class="overlay"></div>
+      <div class="hero-content">
+        <h1>Unlimited movies, TV shows, and more</h1>
+        <h3>Watch anywhere. Cancel anytime.</h3>
+        <p>
+          Ready to watch? Enter your email to create or restart your membership.
+        </p>
+
+        <form class="email-form">
+          <input type="email" placeholder="Email address" required />
+          <button type="submit">Get Started ></button>
+        </form>
+      </div>
+    </section>
+
+    <!-- TRENDING SECTION -->
+    <section class="trending">
+      <h2>Trending Now</h2>
+      <div class="movie-row">
+        <div class="movie-card">
+          <img src="img/feature-1.png" alt="" class="imgrow" />
+        </div>
+        <div class="movie-card">
+          <img src="img/feature-2.png" alt="" class="imgrow" />
+        </div>
+        <div class="movie-card">
+          <img src="img/feature-3.png" alt="" class="imgrow" />
+        </div>
+        <div class="movie-card"><img src="img/feature-4.png" alt="" /></div>
+        <div class="movie-card">
+          <img src="img/feature-2.png" alt="" srcset="" />
+        </div>
+      </div>
+    </section>
+
+    <!-- REASONS SECTION -->
+    <section class="reasons">
+      <h2>More Reasons to Join</h2>
+
+      <div class="reason-grid">
+        <div class="reason-card">
+          <h3>Enjoy on your TV</h3>
+          <p>Watch on Smart TVs, Playstation, Xbox, Chromecast, and more.</p>
+        </div>
+
+        <div class="reason-card">
+          <h3>Download your shows</h3>
+          <p>Save your favourites and always have something to watch.</p>
+        </div>
+
+        <div class="reason-card">
+          <h3>Watch everywhere</h3>
+          <p>
+            Stream unlimited movies and TV shows on your phone, tablet, laptop,
+            and TV.
+          </p>
+        </div>
+
+        <div class="reason-card">
+          <h3>Create profiles for kids</h3>
+          <p>
+            Send kids on adventures with their favourite characters in a safe
+            space.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ SECTION -->
+    <section class="faq">
+      <h2>Frequently Asked Questions</h2>
+
+      <div class="faq-item">
+        <button class="faq-question">What is Netflix?</button>
+        <div class="faq-answer">
+          Netflix is a streaming service that offers a wide variety of
+          award-winning TV shows, movies, anime, documentaries, and more.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">How much does Netflix cost?</button>
+        <div class="faq-answer">
+          Watch Netflix on your smartphone, tablet, Smart TV, laptop, or
+          streaming device, all for one fixed monthly fee.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">Where can I watch?</button>
+        <div class="faq-answer">
+          Watch anywhere, anytime. Sign in with your Netflix account to watch
+          instantly.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">How do I cancel?</button>
+        <div class="faq-answer">
+          Netflix is flexible. There are no pesky contracts and no commitments.
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <p>Questions? Contact us.</p>
+
+      <div class="footer-links">
+        <a href="#">FAQ</a>
+        <a href="#">Help Centre</a>
+        <a href="#">Terms of Use</a>
+        <a href="#">Privacy</a>
+      </div>
+
+      <p class="footer-country">Netflix Nigeria</p>
+    </footer>
+
+    <script>
+      // Simple FAQ toggle
+      document.querySelectorAll(".faq-question").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const answer = btn.nextElementSibling;
+          answer.style.display =
+            answer.style.display === "block" ? "none" : "block";
+        });
+      });
+    </script>
+  </body>
+</html>
